@@ -62,7 +62,7 @@ namespace RealisticWeather
 				ScreenManager.OnPushScreen += OnScreenManagerPushScreen;
 			}
 
-			_reduceStaminaMethod = AccessTools.Method(AccessTools.TypeByName("RBMStance.Stance"), "reduceStamina");
+			_reduceStaminaMethod = AccessTools.Method(AccessTools.TypeByName("RBMStance.Stance"), "ReduceStamina");
 
 			// Check whether RBM is loaded.
 			if (_reduceStaminaMethod != null)
