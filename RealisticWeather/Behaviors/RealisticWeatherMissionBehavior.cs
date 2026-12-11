@@ -175,11 +175,11 @@ namespace RealisticWeather.Behaviors
 							// Multiply the rain particle emission rate according to rain density.
 							if (entity.Name == "psys_game_rain")
 							{
-								entity.SetRuntimeEmissionRateMultiplier((40 * MathF.Max(rainDensity - 0.7f, 0f)) + 2);
+								entity.SetRuntimeEmissionRateMultiplier(2 + (MathF.Max(rainDensity - 0.7f, 0f) * 40));
 							}
 							else if (entity.Name == "psys_game_snow")
 							{
-								entity.SetRuntimeEmissionRateMultiplier((20 * MathF.Max(rainDensity - 0.7f, 0f)) + 2);
+								entity.SetRuntimeEmissionRateMultiplier(2 + (MathF.Max(rainDensity - 0.7f, 0f) * 10));
 							}
 							else
 							{
